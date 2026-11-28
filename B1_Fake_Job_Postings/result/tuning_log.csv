@@ -1,0 +1,9 @@
+model,params,val_PR_AUC
+LogReg,{'C': 0.1},0.6638
+LogReg,{'C': 1},0.8751
+LogReg,{'C': 10},0.9293
+LinearSVM,{'C': 0.01},0.7041
+LinearSVM,{'C': 0.1},0.9067
+LinearSVM,{'C': 1},0.9333
+LightGBM,{'num_leaves': 15},0.9266
+LightGBM,{'num_leaves': 31},0.9312
