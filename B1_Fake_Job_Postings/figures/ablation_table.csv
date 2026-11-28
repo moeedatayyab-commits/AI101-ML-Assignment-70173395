@@ -1,0 +1,4 @@
+features,n_features,precision,recall,f1,pr_auc,roc_auc
+Structured only,92,0.3575,0.6077,0.4501,0.4289,0.9274
+Text only,20000,0.8607,0.8077,0.8333,0.8716,0.9784
+Combined,20092,0.8814,0.8,0.8387,0.8968,0.9882
