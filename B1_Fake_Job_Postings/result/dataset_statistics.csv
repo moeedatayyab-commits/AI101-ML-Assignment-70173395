@@ -1,0 +1,11 @@
+Item,Value
+Total postings,17880
+Fraudulent,866
+Real,17014
+Fraud %,4.84
+Inputs (raw columns),17
+Numeric/binary features built,24
+Categorical features,6
+Text length (description) mean/median chars,1218 / 1017
+Train/Val/Test sizes,12516 / 2682 / 2682
+Seed,1636

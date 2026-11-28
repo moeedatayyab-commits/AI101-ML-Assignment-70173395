@@ -1,0 +1,5 @@
+model,search,chosen,fixed
+LogReg,"C in [0.1, 1, 10]",{'C': 10},"class_weight=balanced, liblinear"
+LinearSVM,"C in [0.01, 0.1, 1]",{'C': 1},class_weight=balanced
+LightGBM,"num_leaves in [15, 31]",{'num_leaves': 31},"300 trees, lr=0.05, colsample=0.3, scale_pos_weight=neg/pos"
+TF-IDF,-,"word 1-2 grams, max 20000, min_df=3, sublinear_tf",English stop-words
