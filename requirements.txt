@@ -1,6 +1,28 @@
+# Python 3.11 recommended (course ai-lab environment)
+# All notebooks (A1, B1, C1) were run on Google Colab.
+# B1 and C1 used a Tesla T4 GPU (C1 needs a GPU).
+# Colab already includes numpy, pandas, matplotlib and scikit-learn.
+# On a local computer, install everything with: pip install -r requirements.txt
+
+# Core packages (A1, B1, C1)
 numpy
 pandas
 matplotlib
 seaborn
 scikit-learn
+
+# B1 - Fake Job Postings
 lightgbm
+kagglehub
+
+# C1 - English to Urdu Translation
+torch
+transformers
+datasets
+sacrebleu
+sentencepiece
+arabic-reshaper
+python-bidi
+
+# To run the notebooks
+notebook
