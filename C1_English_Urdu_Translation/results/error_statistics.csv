@@ -1,0 +1,4 @@
+system,unk (⁇) sentences %,repetition %,empty or 1-word %,avg length ratio (hyp/ref words)
+M1 greedy,0.0,13.7,10.0,0.73
+M1 beam4,0.0,12.25,10.9,0.692
+M2 Marian,0.0,8.1,2.4,1.055
