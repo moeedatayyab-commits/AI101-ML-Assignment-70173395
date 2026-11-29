@@ -1,0 +1,5 @@
+system,sacreBLEU,chrF,avg_words_output
+Model 1 (GRU+attention) - greedy,5.19,21.89,15.78
+Model 1 (GRU+attention) - beam k=4,6.0,22.44,14.96
+Model 2 (MarianMT pretrained) - beam k=4,25.54,45.73,22.81
+Reference (human),,,21.61
