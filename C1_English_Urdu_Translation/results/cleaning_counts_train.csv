@@ -1,0 +1,7 @@
+filter,pairs_after,removed
+raw,753913,0
+1. remove empty,753913,0
+2. remove duplicates,724408,29505
+3. length ratio <= 3,719690,4718
+4. both sides <= 30 tokens,432566,287124
+5. target has Urdu script,431215,1351

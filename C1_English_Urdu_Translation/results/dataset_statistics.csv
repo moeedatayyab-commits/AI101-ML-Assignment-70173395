@@ -1,0 +1,12 @@
+Item,Value
+Train pairs (cleaned subset),80000
+Validation pairs (cleaned),1331
+Test pairs (official),2000
+English mean / median words (train),13.8 / 13
+Urdu mean / median words (train),16.0 / 15
+English word types (train),42305
+Urdu word types (train),22662
+English OOV on test (full train vocab),6.25%
+Urdu OOV on test (full train vocab),4.28%
+English OOV on test (top-8000 words),13.68%
+Urdu OOV on test (top-8000 words),7.23%
